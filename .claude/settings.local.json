@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(where uv:*)",
+      "Bash(\"/c/Users/Mohit Dhingra/AppData/Local/Python/bin/python3\" -m pip --version 2>&1)",
+      "Bash(cd:*)",
+      "Bash(netstat:*)"
+    ]
+  }
+}
